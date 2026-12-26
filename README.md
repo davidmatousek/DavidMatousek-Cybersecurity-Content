@@ -14,9 +14,9 @@ A guide for developers who build applications with AI coding tools. The coding a
 
 ### AI Coding Agent Security
 
-Three one-page references for running AI coding agents with least privilege. They cover securing agents in the IDE, setting up a sandbox, and building a secure agent, and come with ready-to-use agent files and settings files for Claude Code, GitHub Copilot, Antigravity, and Codex.
+Three one-page references for running AI coding agents with least privilege. They cover securing agents in the IDE, setting up a sandbox, and building a secure agent. Two six-page guides give the full sandbox setup and agent build. They come with ready-to-use agent files and settings files for Claude Code, GitHub Copilot, Antigravity, and Codex.
 
-- [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md): the three PDFs, the agent and settings files, and how they were tested
+- [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md): the three PDFs, the two guides, the agent and settings files, and how they were tested
 
 ---
 
@@ -67,7 +67,7 @@ David Matousek is the author of *Agentic-Oriented Development*, available to rea
 
 ## License
 
-Each folder carries its own terms. In [AOD Patterns](./AOD%20Patterns/README.md#license), the pattern cards are CC BY 4.0 and the guide is all rights reserved. In [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md#license), the one-page PDFs are CC BY 4.0 and the agent and settings files are MIT. The rest of this content is shared for educational and professional use. See each framework document for its terms.
+Each folder carries its own terms. In [AOD Patterns](./AOD%20Patterns/README.md#license), the pattern cards are CC BY 4.0 and the guide is all rights reserved. In [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md#license), the one-page PDFs and the guides are CC BY 4.0 and the agent and settings files are MIT. The rest of this content is shared for educational and professional use. See each framework document for its terms.
 
 ## Contributing
 

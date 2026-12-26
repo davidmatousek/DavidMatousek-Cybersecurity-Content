@@ -6,22 +6,27 @@ Agent files and settings files for running AI coding agents with least privilege
 2. How to Set Up a Sandbox for AI Coding Agents
 3. How to Build a Secure AI Coding Agent
 
+Two guides give the full setup behind references 2 and 3, step by step: [How to Set Up a Sandbox for AI Coding Agents](guides/how-to-set-up-a-sandbox.md) and [How to Build a Secure AI Coding Agent](guides/how-to-build-a-secure-agent.md). Each is six pages.
+
 Version 1.0, December 2026.
 
 ## Download
 
-The three PDFs are free downloads from the [v1.0 release](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/tag/ai-coding-agent-security-v1.0). Each is one US Letter page.
+The PDFs are free downloads from the [v1.0 release](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/tag/ai-coding-agent-security-v1.0). The one-page references are one US Letter page each. The guides are six pages each, with the same text as the Markdown in `guides/`.
 
 | File | What it covers | Size |
 |------|----------------|------|
 | [Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf) | Six threats to a developer workstation and five controls that reduce them | 406 KB |
 | [How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf) | Isolation levels, sandbox settings for four coding tools, and three tests | 333 KB |
 | [How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf) | Six steps from choosing a role to testing the agent | 370 KB |
+| [How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-Guide-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-Guide-v1.0.pdf) | Guide: isolation levels, setup for four coding tools, a dev container, and verification tests | 668 KB |
+| [How-to-Build-a-Secure-AI-Coding-Agent-Guide-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-Guide-v1.0.pdf) | Guide: roles, the annotated agent file, field reference, instructions, and verification tests | 531 KB |
 
 ## What's here
 
 | Folder | What it holds |
 |--------|---------------|
+| `guides/` | The two guides, in Markdown |
 | `agents/<coding-tool>/` | Six agent files per coding tool, one per role |
 | `settings/<coding-tool>/` | Settings files that turn on the sandbox, the network allowlist, and deny rules, with a README that explains each setting |
 | `settings/dev-container/` | A dev container template that mounts only the project (isolation level 2), with its tests. Not tested yet |
@@ -113,6 +118,6 @@ Google moved free and Pro users from Gemini CLI to Antigravity CLI in June 2026.
 
 ## License
 
-The one-page PDFs are licensed CC BY 4.0. The agent files and settings files are licensed MIT, so you can copy them into your projects. See [LICENSE.md](LICENSE.md).
+The one-page PDFs and the guides are licensed CC BY 4.0. The agent files and settings files are licensed MIT, so you can copy them into your projects. See [LICENSE.md](LICENSE.md).
 
 Views are my own, not my employer's.

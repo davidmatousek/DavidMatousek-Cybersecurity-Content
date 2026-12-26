@@ -3,6 +3,7 @@
 | Material | License |
 |----------|---------|
 | The three one-page references (PDFs in the releases) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| The two guides (`guides/` and their PDFs in the releases) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Files in `agents/` and `settings/` | MIT, below |
 
 ## MIT License
