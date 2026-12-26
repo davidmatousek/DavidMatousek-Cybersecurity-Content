@@ -1,51 +1,64 @@
 # Cybersecurity Content
 
-Practical frameworks and guides for security professionals and developers building with AI, by [David Matousek](https://github.com/davidmatousek).
+Practical frameworks and guides for security professionals and developers building with AI, by [David Matousek](https://github.com/davidmatousek). Every PDF below is a free download.
+
+---
+
+## One-Page References
+
+Each reference is one US Letter page.
+
+| Title | What it covers | Version | Download | License |
+|-------|----------------|---------|----------|---------|
+| Securing AI Coding Agents in the IDE | Six threats to a developer workstation and five controls that reduce them | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf) | CC BY 4.0 |
+| How to Set Up a Sandbox for AI Coding Agents | Isolation levels, sandbox settings for four coding tools, and three tests | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf) | CC BY 4.0 |
+| How to Build a Secure AI Coding Agent | Six steps from choosing a role to testing the agent | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf) | CC BY 4.0 |
+
+The agent files and settings files that go with these pages, for Claude Code, GitHub Copilot, Antigravity, and Codex, are in [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md) (MIT).
 
 ---
 
 ## Guides
 
-### AOD Patterns: A Developer's Guide to Building with AI Coding Tools
+| Title | What it covers | Version | Download | License |
+|-------|----------------|---------|----------|---------|
+| AOD Patterns: A Developer's Guide to Building with AI Coding Tools | Eight steps to build an application with AI coding tools, one per chapter. 157 pages | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Guide-v1.0.pdf) | All rights reserved |
+| How to Set Up a Sandbox for AI Coding Agents (guide) | Isolation levels, setup for four coding tools, a dev container, and verification tests. 6 pages | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-Guide-v1.0.pdf) | CC BY 4.0 |
+| How to Build a Secure AI Coding Agent (guide) | Roles, the annotated agent file, field reference, instructions, and verification tests. 6 pages | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-Guide-v1.0.pdf) | CC BY 4.0 |
 
-A guide for developers who build applications with AI coding tools. The coding agent writes the code, and the developer owns three things: what done means, what the coding agent sees, and the proof that the work is done. Eight steps, one per chapter, with 44 two-sided pattern cards you can print, share, and adapt (CC BY 4.0).
-
-- [AOD Patterns](./AOD%20Patterns/README.md): what's inside, the downloads (guide PDF, card deck PDF, card sheets PDF), and the card gallery
-
-### AI Coding Agent Security
-
-Three one-page references for running AI coding agents with least privilege. They cover securing agents in the IDE, setting up a sandbox, and building a secure agent. Two six-page guides give the full sandbox setup and agent build. They come with ready-to-use agent files and settings files for Claude Code, GitHub Copilot, Antigravity, and Codex.
-
-- [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md): the three PDFs, the two guides, the agent and settings files, and how they were tested
+More on each: [AOD Patterns](./AOD%20Patterns/README.md) (what's inside, the eight steps). The two AI coding agent guides also read as Markdown in [guides/](./AI%20Coding%20Agent%20Security/guides/).
 
 ---
 
 ## Frameworks
 
-### Security Manifesto
+| Title | What it covers | Version | Download | License |
+|-------|----------------|---------|----------|---------|
+| The Seven Strategic Cybersecurity Posture Domains | A strategic framework for assessing and improving an organization's security posture across seven domains | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/raw/main/The%20Seven%20Strategic%20Cybersecurity%20Posture%20Domains/The%20Seven%20Strategic%20Cybersecurity%20Posture%20Domains%20v1.0.pdf) | [See License](#license) |
+| Security Manifesto | A 10-principle security framework for AI-assisted development. It plugs into Claude Code or any AI coding assistant to enforce secure-by-default practices | 2025 | [Framework](./SecurityManifesto/SecurityManifesto.md), [Integration guide](./SecurityManifesto/Readme.md) | [See License](#license) |
 
-A 10-principle security framework for AI-assisted development. It plugs into Claude Code (or any AI coding assistant) to enforce secure-by-default practices across every code generation and file operation.
+The Security Manifesto covers memory safety, input validation, secure defaults, security logging, least privilege, encryption, fail-secure patterns, dependency security, secret management, and security testing integration.
 
-**Covers:** memory safety, input validation, secure defaults, security logging, least privilege, encryption, fail-secure patterns, dependency security, secret management, and security testing integration.
+---
 
-- [Security Manifesto](./SecurityManifesto/SecurityManifesto.md): the full framework
-- [Integration Guide](./SecurityManifesto/Readme.md): setup instructions for Claude Code projects
+## Card Deck
 
-### The Seven Strategic Cybersecurity Posture Domains
+Each of the 44 AOD Patterns cards has two sides. The front helps you choose a pattern, and the back helps you apply it.
 
-A strategic framework for assessing and improving an organization's security posture across seven domains.
+| Title | What it covers | Version | Download | License |
+|-------|----------------|---------|----------|---------|
+| AOD Patterns card deck | All 44 cards, fronts and backs, laid out for double-sided printing with cut marks | v1.0 | [PDF, 17 MB](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Deck-v1.0.pdf) | CC BY 4.0 |
+| AOD Patterns card sheets | Each card on its own letter-size page | v1.0 | [PDF, 26 MB](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Sheets-v1.0.pdf) | CC BY 4.0 |
 
-- [Framework (PDF)](./The%20Seven%20Strategic%20Cybersecurity%20Posture%20Domains/The%20Seven%20Strategic%20Cybersecurity%20Posture%20Domains%20v1.0.pdf)
+Browse every card as an image in the [card gallery](./AOD%20Patterns/README.md#the-pattern-cards).
 
 ---
 
 ## Talks
 
-### The AI Security Assessment Playbook
-
-The playbook from a guest lecture for Penn State Greater Allegheny's CYBER 262 Cyber Defense course, April 2026.
-
-- [Playbook (PDF)](./Speaking/2026-04-13%20-%20Penn%20State%20Greater%20Allegheny%20-%20CYBER%20262%20Cyber%20Defense/2026-04-13-ai-security-playbook.pdf)
+| Title | What it covers | Date | Download | License |
+|-------|----------------|------|----------|---------|
+| The AI Security Assessment Playbook | Guest lecture for Penn State Greater Allegheny's CYBER 262 Cyber Defense course | April 2026 | [PDF, 19 MB](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/raw/main/Speaking/2026-04-13%20-%20Penn%20State%20Greater%20Allegheny%20-%20CYBER%20262%20Cyber%20Defense/2026-04-13-ai-security-playbook.pdf) | [See License](#license) |
 
 ---
 
@@ -64,6 +77,8 @@ David Matousek is the author of *Agentic-Oriented Development*, available to rea
 
 - [LinkedIn](https://www.linkedin.com/in/davidmatousek)
 - [davidmatousek.com](https://www.davidmatousek.com)
+
+Views are my own, not my employer's.
 
 ## License
 
