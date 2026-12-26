@@ -1,0 +1,29 @@
+# AI Coding Agent Security: Gemini CLI policy rules.
+# v1.0, December 2026. Tested on Gemini CLI 0.70.0 (macOS). License: MIT.
+# Save as ~/.gemini/policies/agent-security.toml (user), or in the admin
+# policy folder to enforce it for everyone. Gemini CLI ignores a project's
+# own .gemini/policies folder. See README.md in the settings folder.
+#
+# A deny rule applies in every approval mode. Each rule matches text in the
+# tool's arguments, so a command that builds a path in pieces can get past
+# it. The strict sandbox profiles cover that gap for reads outside the
+# project.
+
+# Block reads of secrets: SSH keys, cloud, Kubernetes, container, Git host,
+# and package registry credentials, and .env files.
+[[rule]]
+toolName = ["read_file", "read_many_files", "grep_search", "glob", "list_directory", "run_shell_command"]
+argsPattern = '(\.ssh|\.aws/|\.azure/|\.config/gcloud|\.config/gh/|\.kube/|\.docker/config\.json|\.git-credentials|\.netrc|\.npmrc|\.pypirc|\.env)'
+decision = "deny"
+priority = 999
+denyMessage = "Blocked by policy: secrets and credential files."
+
+# Block edits to agent, IDE, CI, and Git configuration, and to the
+# instruction files the agent loads every session. Remove GEMINI.md and
+# AGENTS.md from the pattern if you want the agent to update them.
+[[rule]]
+toolName = ["write_file", "replace", "run_shell_command"]
+argsPattern = '(\.gemini/|\.vscode/|\.github/workflows/|\.git/|GEMINI\.md|AGENTS\.md)'
+decision = "deny"
+priority = 998
+denyMessage = "Blocked by policy: agent and CI configuration. Propose the change instead."

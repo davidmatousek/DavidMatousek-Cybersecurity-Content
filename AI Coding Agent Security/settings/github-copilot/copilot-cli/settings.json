@@ -1,0 +1,47 @@
+// AI Coding Agent Security: Copilot CLI user settings
+// v1.0, December 2026. Checked against the Copilot CLI help and tested on
+// Copilot CLI 1.0.129 (macOS), December 2026.
+// github.com/davidmatousek/DavidMatousek-Cybersecurity-Content
+//   folder "AI Coding Agent Security". License: MIT.
+//
+// Save as ~/.copilot/settings.json, or merge these keys into the file you
+// have. Not in the repository's .github/copilot/settings.json: anyone who
+// can change the repository can change that file. README.md in the
+// github-copilot folder explains each setting.
+{
+  "sandbox": {
+    // Run terminal commands in the operating system sandbox (Seatbelt on
+    // macOS 15 or later). Off by default.
+    "enabled": true,
+    // The model can't ask to run a command outside the sandbox.
+    "allowBypass": false,
+    // Don't open developer tool folders, which can hold registry tokens.
+    "allowDevToolAccess": false,
+    "userPolicy": {
+      "filesystem": {
+        // Secrets. Blocks terminal commands and the built-in file tools.
+        // Add your own credential folders.
+        "deniedPaths": [
+          "~/.ssh", "~/.aws", "~/.config/gcloud", "~/.azure", "~/.kube",
+          "~/.docker", "**/.env*"
+        ],
+        // Agent and CI configuration in the project: read, never write.
+        "readonlyPaths": [
+          ".github", ".vscode", ".copilot", "AGENTS.md"
+        ]
+      },
+      "network": {
+        // Network allowlist. A non-empty list blocks every other host.
+        // Edit it for your package registries and Git host.
+        "allowedHosts": [
+          "github.com", "api.github.com", "registry.npmjs.org", "pypi.org",
+          "files.pythonhosted.org"
+        ]
+      }
+    }
+  },
+  "permissions": {
+    // --yolo, --allow-all, and --allow-all-tools are ignored.
+    "disableBypassPermissionsMode": "disable"
+  }
+}

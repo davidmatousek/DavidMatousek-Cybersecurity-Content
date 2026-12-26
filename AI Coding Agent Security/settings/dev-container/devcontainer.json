@@ -1,0 +1,10 @@
+{
+  "name": "agent-sandbox",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "workspaceFolder": "/workspace",
+  "mounts": [],
+  "remoteEnv": {
+    "SSH_AUTH_SOCK": ""
+  }
+}

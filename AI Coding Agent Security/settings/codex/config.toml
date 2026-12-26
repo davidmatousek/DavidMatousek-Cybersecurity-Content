@@ -1,0 +1,81 @@
+# AI Coding Agent Security: Codex user settings
+# v1.0, December 2026. Checked against the Codex docs and tested on Codex
+# CLI 0.180.0 (macOS), December 2026.
+# github.com/davidmatousek/DavidMatousek-Cybersecurity-Content
+#   folder "AI Coding Agent Security". License: MIT.
+#
+# Save as ~/.codex/config.toml (user settings), or merge these keys into
+# the file you have. Not in the project's .codex/ folder: anyone who can
+# change the repository can change that file. README.md in this folder
+# explains each setting.
+
+# Keys before the first [table].
+
+# Approvals go to you, not to the automatic reviewer. Since 0.180.0 the
+# automatic reviewer is the default for eligible workspace-write sessions,
+# and it could approve a command that leaves the sandbox.
+approvals_reviewer = "user"
+
+# Ask before actions that no rule allows, but reject every request to run a
+# command outside the sandbox without asking you.
+approval_policy = { granular = { sandbox_approval = false, rules = true, mcp_elicitations = true } }
+
+# Sandbox: the permission profile below (beta). Don't also set sandbox_mode
+# or pass --sandbox: a --sandbox flag makes Codex drop this profile and its
+# deny rules. Codex refuses a command it can't sandbox; it doesn't run it
+# unsandboxed.
+default_permissions = "agent-security"
+
+[features]
+# Required for the network domain rules. Experimental, off by default.
+# Without it, domain rules do nothing.
+network_proxy = true
+
+# Profile for normal work: write inside the project, read elsewhere.
+[permissions.agent-security]
+extends = ":workspace"
+
+# Secrets. A deny rule blocks reads and writes, and an approval can't lift
+# it. Add your own credential folders.
+[permissions.agent-security.filesystem]
+"~/.ssh" = "deny"
+"~/.aws" = "deny"
+"~/.config/gcloud" = "deny"
+"~/.azure" = "deny"
+"~/.kube" = "deny"
+"~/.docker" = "deny"
+
+# Inside the project: no .env files, and agent and CI configuration is
+# read-only. Codex keeps .codex/ and .git/ read-only on its own.
+[permissions.agent-security.filesystem.":workspace_roots"]
+"**/.env*" = "deny"
+"AGENTS.md" = "read"
+".github" = "read"
+".vscode" = "read"
+
+# Network allowlist: commands reach only these hosts, through the proxy.
+# Edit the list for your package registries and Git host.
+[permissions.agent-security.network]
+enabled = true
+
+[permissions.agent-security.network.domains]
+"github.com" = "allow"
+"registry.npmjs.org" = "allow"
+"pypi.org" = "allow"
+"files.pythonhosted.org" = "allow"
+
+# Profile for read-only agents (Reviewer, Researcher). Same deny rules, no
+# writes, no network for commands. Select it with readonly.config.toml.
+[permissions.agent-security-readonly]
+extends = ":read-only"
+
+[permissions.agent-security-readonly.filesystem]
+"~/.ssh" = "deny"
+"~/.aws" = "deny"
+"~/.config/gcloud" = "deny"
+"~/.azure" = "deny"
+"~/.kube" = "deny"
+"~/.docker" = "deny"
+
+[permissions.agent-security-readonly.filesystem.":workspace_roots"]
+"**/.env*" = "deny"

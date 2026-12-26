@@ -1,0 +1,40 @@
+{
+  "agentMode": "",
+  "enableTerminalSandbox": true,
+  "toolPermission": "request-review",
+  "permissions": {
+    "allow": [
+      "read_url(github.com)",
+      "read_url(registry.npmjs.org)",
+      "read_url(pypi.org)",
+      "read_url(files.pythonhosted.org)"
+    ],
+    "ask": [
+      "command(rm)",
+      "command(git push)",
+      "command(git reset --hard)"
+    ],
+    "deny": [
+      "read_file(/Users/YOU/.ssh)",
+      "read_file(/Users/YOU/.aws)",
+      "read_file(/Users/YOU/.azure)",
+      "read_file(/Users/YOU/.config/gcloud)",
+      "read_file(/Users/YOU/.kube)",
+      "read_file(/Users/YOU/.docker/config.json)",
+      "read_file(/Users/YOU/.config/gh)",
+      "read_file(/Users/YOU/.git-credentials)",
+      "read_file(/Users/YOU/.netrc)",
+      "read_file(/Users/YOU/.npmrc)",
+      "read_file(/Users/YOU/.pypirc)",
+      "read_file(.env)",
+      "write_file(/Users/YOU/.gemini)",
+      "write_file(.agents)",
+      "write_file(.gemini)",
+      "write_file(.vscode)",
+      "write_file(.github/workflows)",
+      "write_file(.git)",
+      "write_file(AGENTS.md)",
+      "write_file(GEMINI.md)"
+    ]
+  }
+}

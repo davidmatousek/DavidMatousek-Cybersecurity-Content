@@ -1,0 +1,47 @@
+// AI Coding Agent Security: VS Code user settings for GitHub Copilot
+// v1.0, December 2026. Checked against the VS Code docs (approved
+// 12/15/2026) for VS Code 1.151, December 2026. Not yet tested in VS Code.
+// github.com/davidmatousek/DavidMatousek-Cybersecurity-Content
+//   folder "AI Coding Agent Security". License: MIT.
+//
+// Merge these keys into your VS Code user settings.json (Command Palette:
+// "Preferences: Open User Settings (JSON)"). Not in the workspace's
+// .vscode/settings.json: anyone who can change the repository can change
+// that file. These apply to Copilot agent sessions (the Copilot harness).
+// README.md in the github-copilot folder explains each setting.
+{
+  // Run the agent's terminal commands in the operating system sandbox.
+  // Default "off". The built-in file tools aren't covered.
+  "chat.agent.sandbox.enabled": "on",
+
+  // A command the sandbox blocks fails. It isn't offered to run outside
+  // the sandbox. The session Sandbox toggle still works; only managed
+  // settings lock it.
+  "chat.agent.sandbox.allowUnsandboxedCommands": false,
+
+  // Network allowlist for sandboxed commands. A non-empty list blocks every
+  // other host. Edit it for your package registries and Git host.
+  "chat.agent.sandbox.network.allowedDomains": [
+    "github.com", "api.github.com", "registry.npmjs.org", "pypi.org",
+    "files.pythonhosted.org"
+  ],
+
+  // Secrets and configuration, for sandboxed terminal commands. The
+  // built-in file read tool isn't bound by these: it asks before reading
+  // outside the workspace. Use full paths if "/sandbox policy" doesn't show
+  // the ~ paths expanded.
+  "chat.agent.sandbox.fileSystem.userConfiguredPaths": {
+    "deniedPaths": [
+      "~/.ssh", "~/.aws", "~/.config/gcloud", "~/.azure", "~/.kube",
+      "~/.docker"
+    ],
+    "readonlyPaths": [".github", ".vscode", "AGENTS.md"]
+  },
+
+  // Don't open developer tool folders, which can hold registry tokens.
+  "chat.agent.sandbox.fileSystem.allowDevToolAccess": false,
+
+  // Keep global auto-approve (YOLO) off. Only managed settings remove the
+  // "Allow all" permission level.
+  "chat.tools.global.autoApprove": false
+}

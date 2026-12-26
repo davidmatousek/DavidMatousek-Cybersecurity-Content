@@ -1,0 +1,21 @@
+{
+  // AI Coding Agent Security: Gemini CLI user settings.
+  // v1.0, December 2026. Tested on Gemini CLI 0.70.0 (macOS). License: MIT.
+  // Save as ~/.gemini/settings.json, or merge these keys into yours.
+  // Each setting is explained in README.md in this folder.
+  "tools": {
+    // Run Gemini CLI inside the operating system sandbox (Seatbelt on macOS).
+    // Pick the profile with the SEATBELT_PROFILE environment variable.
+    "sandbox": true
+  },
+  "security": {
+    // A --yolo flag or YOLO approval mode stops the CLI with an error.
+    "disableYoloMode": true,
+    // Removes the "Always allow" choice from approval prompts.
+    "disableAlwaysAllow": true,
+    // Approvals last for the session only, never across sessions.
+    "enablePermanentToolApproval": false,
+    // Hides secret-looking environment variables from tools and hooks.
+    "environmentVariableRedaction": { "enabled": true }
+  }
+}

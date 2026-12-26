@@ -1,0 +1,8 @@
+# AI Coding Agent Security: read-only session layer for Codex
+# v1.0, December 2026. Tested on Codex CLI 0.180.0. License: MIT.
+#
+# Save as ~/.codex/readonly.config.toml next to config.toml. Start a
+# read-only session with: codex -p readonly
+# Use it for the Reviewer and Researcher agents. Codex agent files can't
+# set the sandbox, so the session has to be read-only.
+default_permissions = "agent-security-readonly"

@@ -1,0 +1,22 @@
+# AI Coding Agent Security: Codex rules (execpolicy). v1.0, December 2026.
+# Copy to ~/.codex/rules/agent-security.rules (user settings, not the project's .codex/rules/).
+# Codex asks you before running a command that starts with one of these prefixes.
+# Codex applies the most restrictive match: forbidden > prompt > allow.
+
+prefix_rule(
+    pattern = ["git", "push"],
+    decision = "prompt",
+    justification = "Pushing to Git needs your approval.",
+)
+
+prefix_rule(
+    pattern = ["rm"],
+    decision = "prompt",
+    justification = "Deleting files needs your approval.",
+)
+
+prefix_rule(
+    pattern = ["git", "reset", "--hard"],
+    decision = "prompt",
+    justification = "Discarding changes needs your approval.",
+)
