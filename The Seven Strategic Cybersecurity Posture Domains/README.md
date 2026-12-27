@@ -4,6 +4,8 @@ A one-page framework that sorts 81 security tool categories into seven posture m
 
 This is my own framework, first published in 2025 as a Venn diagram (v1.0). Version 1.1 (December 2026) changes the layout and renames the Device domain to Endpoint. The tool categories and their domains are unchanged.
 
+<a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/seven-posture-domains-v1.1/The-Seven-Strategic-Cybersecurity-Posture-Domains-v1.1.pdf"><img src="The-Seven-Strategic-Cybersecurity-Posture-Domains-v1.1.png" width="640" alt="The Seven Strategic Cybersecurity Posture Domains v1.1, the one-page framework"></a>
+
 ## Download
 
 | File | What it covers | Size |

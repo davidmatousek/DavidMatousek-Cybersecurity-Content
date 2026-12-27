@@ -6,6 +6,8 @@ The five types are my own classification, not a standard. They build on NIST SP 
 
 Version 1.0, December 2026. Facts checked against the named sources in December 2026.
 
+<a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/sandbox-isolation-types-v1.0/AI-Agent-Sandbox-Isolation-Types-v1.0.pdf"><img src="AI-Agent-Sandbox-Isolation-Types-v1.0.png" width="640" alt="AI Agent Sandbox Isolation Types v1.0, the one-page reference"></a>
+
 ## Download
 
 The PDF is a free download from the [v1.0 release](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/tag/sandbox-isolation-types-v1.0). It is one US Letter page.

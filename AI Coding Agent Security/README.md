@@ -22,6 +22,14 @@ The PDFs are free downloads from the [v1.0 release](https://github.com/davidmato
 | [How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-Guide-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-Guide-v1.0.pdf) | Guide: isolation levels, setup for four coding tools, a dev container, and verification tests | 668 KB |
 | [How-to-Build-a-Secure-AI-Coding-Agent-Guide-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-Guide-v1.0.pdf) | Guide: roles, the annotated agent file, field reference, instructions, and verification tests | 531 KB |
 
+The three one-page references (select a page to download its PDF):
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf"><img src="previews/Securing-AI-Coding-Agents-in-the-IDE-v1.0.png" width="240" alt="Securing AI Coding Agents in the IDE, one-page reference"></a><br><b>Securing AI Coding Agents in the IDE</b></td><td align="center" valign="top" width="33%"><a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf"><img src="previews/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.png" width="240" alt="How to Set Up a Sandbox for AI Coding Agents, one-page reference"></a><br><b>How to Set Up a Sandbox for AI Coding Agents</b></td><td align="center" valign="top" width="33%"><a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf"><img src="previews/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.png" width="240" alt="How to Build a Secure AI Coding Agent, one-page reference"></a><br><b>How to Build a Secure AI Coding Agent</b></td>
+</tr>
+</table>
+
 ## What's here
 
 | Folder | What it holds |
