@@ -2,16 +2,19 @@
 
 Ten secure-coding rules for AI coding agents, and the check that enforces each one. You add the rules to your project's instruction file, and the coding agent reads them at the start of each session. Each rule names the continuous integration (CI) or review check that enforces it. Your team sets up those checks. This folder doesn't include them. The rules cover the code the agent writes. For the agent's own permissions and sandbox, see [AI Coding Agent Security](../AI%20Coding%20Agent%20Security/README.md).
 
-Version 2.0, December 2026, by David Matousek.
+<a href="Security-Manifesto-v2.0.png"><img src="Security-Manifesto-v2.0.png" width="640" alt="Security Manifesto v2.0, the one-page reference"></a>
 
-<a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/security-manifesto-v2.0/Security-Manifesto-v2.0.pdf"><img src="Security-Manifesto-v2.0.png" width="640" alt="Security Manifesto v2.0, the one-page reference"></a>
+[View the PDF](Security-Manifesto-v2.0.pdf) · [Download PDF (v2.0, 280 KB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/security-manifesto-v2.0/Security-Manifesto-v2.0.pdf)
+
+Version 2.0, December 2026, by David Matousek.
 
 ## Files
 
 | File | What it is |
 |------|------------|
 | [SecurityManifesto.md](SecurityManifesto.md) | The ten rules and the Definition of done (the checks a change must pass before it counts as finished), written for a coding agent to read. Its contents go into your AGENTS.md file, as the setup below shows. |
-| [Security-Manifesto-v2.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/security-manifesto-v2.0/Security-Manifesto-v2.0.pdf) | The same rules on one US Letter page, with setup notes and a glossary, from the [v2.0 release](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/tag/security-manifesto-v2.0). |
+| [Security-Manifesto-v2.0.pdf](Security-Manifesto-v2.0.pdf) | The same rules on one US Letter page, with setup notes and a glossary. [Download PDF (v2.0, 280 KB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/security-manifesto-v2.0/Security-Manifesto-v2.0.pdf) |
+| [Security-Manifesto-v2.0.png](Security-Manifesto-v2.0.png) | The page as an image. |
 | [v1.0/](v1.0/) | The 2025 version, kept for reference. |
 
 ## Set it up
@@ -47,7 +50,7 @@ Version 2.0, December 2026, by David Matousek.
 - Each rule names the check that enforces it, because instruction files are not enforced.
 - The setup loads the file into every session. The v1.0 setup named the file in a sentence in CLAUDE.md, which doesn't load it.
 - It works with any coding agent that reads AGENTS.md, not only Claude Code.
-- New in the rules: confirm a package exists before adding it (AI models invent package names), pin versions in a lockfile, build an SBOM, treat AI model output as untrusted input, support phishing-resistant MFA, hash passwords with a slow, salted function, make algorithms configurable so you can move to post-quantum key exchange, and leave merge to a person.
+- New in the rules: confirm a package exists before adding it (AI models invent package names), pin versions in a lockfile, build an SBOM, treat AI model output as untrusted input, support phishing-resistant multi-factor authentication (MFA), hash passwords with a slow, salted function, make algorithms configurable so you can move to post-quantum key exchange, and leave merge to a person.
 - New section: a Definition of done, with each item labeled Code (a test or scanner) or Human (a reviewer).
 - Removed: the canned replies and refusal message that v1.0 scripted for the agent. They shaped its tone but not the code's security. Also removed: the lists by technology (web, API, database, cloud). Scanner jobs that v1.0 asked the agent to do, such as scanning for secrets, are now checks in CI.
 - Shorter: SecurityManifesto.md is 116 lines, down from 189. [Anthropic advises](https://code.claude.com/docs/en/memory) keeping CLAUDE.md under 200 lines, because longer files use more of the agent's context window (the text it can hold at once) and are followed less reliably. Imported files count toward that size, so keep the rest of CLAUDE.md short.

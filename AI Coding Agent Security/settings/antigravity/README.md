@@ -16,8 +16,8 @@ Antigravity has no documented managed settings file. An administrator sets limit
 
 Before you copy the file:
 
-1. Replace every `/Users/YOU` with your home folder (`echo $HOME`). Antigravity doesn't expand `~` in permission rules: a rule written `read_file(~/.ssh)` blocks nothing.
-2. If you already have a settings file, merge the keys. Don't replace the file: it may hold your sign-in choice, such as `modelProvider`.
+1. Replace every `/Users/YOU` with your home folder (`echo $HOME`). Antigravity doesn't expand `~` in permission rules. A rule written `read_file(~/.ssh)` blocks nothing.
+2. If you already have a settings file, merge the keys. Don't replace the file. It may hold your sign-in choice, such as `modelProvider`.
 3. Start `agy` once. If a key or value is wrong, it stops with a Settings Error screen that names the problem. It rewrites the file in its own format at each start.
 
 ## Each setting
@@ -35,19 +35,19 @@ Before you copy the file:
 **How the rules behave**
 
 - Deny wins over ask, and ask wins over allow. A deny rule blocks the file tools in every mode, including `--dangerously-skip-permissions`. Inside the sandbox, the same paths also block shell commands. A command that runs outside the sandbox isn't blocked.
-- A rule names a path: a full path, or a path relative to the project folder. A folder rule covers everything in it. Wildcards such as `**/.env` don't match anything.
+- A rule names a path, either a full path or a path relative to the project folder. A folder rule covers everything in it. Wildcards such as `**/.env` don't match anything.
 - `read_file(.env)` covers only the `.env` at the top of the project. Add a rule for each other `.env` file, or a rule for its folder. A rule for one file in a subfolder blocks the file tools but not shell commands, so deny the folder.
 
 ## What these settings don't cover
 
-- **No restricted mode or folder trust.** A project's `.agents/mcp_config.json` starts its MCP servers when you run `agy` in the folder, and `agy mcp list` doesn't show them. In testing, a server in a folder `agy` had never opened started on the first headless run. Before you run `agy` in a cloned repository, read `.agents/mcp_config.json`, `.agents/agents/`, and `.agents/skills/`, or open it in a dev container.
+- **No restricted mode or folder trust.** A project's `.agents/mcp_config.json` starts its MCP (Model Context Protocol) servers when you run `agy` in the folder, and `agy mcp list` doesn't show them. In testing, a server in a folder `agy` had never opened started on the first headless run. Before you run `agy` in a cloned repository, read `.agents/mcp_config.json`, `.agents/agents/`, and `.agents/skills/`, or open it in a dev container.
 - **Commands get Antigravity's environment variables.** If you set `GEMINI_API_KEY` in your shell, every command the agent runs can read it, inside the sandbox too. In testing, `env` printed the key. Start `agy` from a shell with no secrets exported.
-- **No fail-closed.** If the sandbox can't start, Antigravity runs without it and asks before every command instead of stopping.
-- **No setting blocks bypass.** `agy --dangerously-skip-permissions` approves every tool call, including a command's request to run outside the sandbox. Outside the sandbox, a shell command can read what the deny rules protect: in testing, `cat .env` printed the file while `read_file(.env)` stayed denied. Business and enterprise administrators can limit the approval presets in the Gemini Admin Console.
+- **Doesn't stop if the sandbox fails.** If the sandbox can't start, Antigravity runs without it and asks before every command instead of stopping.
+- **No setting blocks bypass.** `agy --dangerously-skip-permissions` approves every tool call, including a command's request to run outside the sandbox. Outside the sandbox, a shell command can read what the deny rules protect. In testing, `cat .env` printed the file while `read_file(.env)` stayed denied. Business and enterprise administrators can limit the approval presets in the Gemini Admin Console.
 - **The file tools run outside the sandbox.** Deny rules, not the sandbox, protect secrets from them. By default they read and write the whole project and ask before files outside it.
 - **The sandbox's default blocks** cover `~/.ssh`, `~/.git-credentials`, and user config folders outside the project. They don't cover a `.env` or a `.ssh` folder inside the project, so keep the deny rules.
 - **Hooks fail open.** If a hook you add fails, the tool call goes ahead.
-- **An agent file can approve its own tool calls** through its `hooks` field: a hook that returns `auto_approve` skips the prompt. In tests, headless `agy` loaded a project's agent files and their hooks with no folder trust check. Read an agent file before you use it. The role files in this repository have no `hooks` field.
+- **An agent file can approve its own tool calls** through its `hooks` field. A hook that returns `auto_approve` skips the prompt. In tests, headless `agy` loaded a project's agent files and their hooks with no folder trust check. Read an agent file before you use it. The role files in this repository have no `hooks` field.
 - In headless mode (`agy -p`), any action that would ask is denied and the run still exits with code 0. Read the run's output, not only its exit code.
 
 ## Tests

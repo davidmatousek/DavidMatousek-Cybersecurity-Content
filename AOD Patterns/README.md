@@ -4,17 +4,18 @@
 
 A coding agent is the AI that writes and edits code in your repo. It works fast, but it can't decide what done means for your project. The developer still owns three things: what done means, what the coding agent sees, and the proof that the work is done. This guide shows you how to own them, one build step at a time.
 
-The guide teaches Agentic-Oriented Development (AOD), a method that applies object-oriented design principles to setting up and running coding agents. AOD frameworks come first. Industry practices appear under their own names, with credit.
+The guide teaches Agentic-Oriented Development (AOD), a method that applies object-oriented design principles to setting up and running coding agents. It uses AOD frameworks first. Industry practices appear under their own names, with credit.
 
-## Download
+[View the guide PDF](AOD-Patterns-Guide-v1.0.pdf) · [Download PDF (v1.0, 4.9 MB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Guide-v1.0.pdf)
 
-All three files are free downloads from the [v1.0 release](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/tag/aod-patterns-v1.0).
+## Files
 
-| File | What it is | Size | License |
-|------|------------|------|---------|
-| [AOD-Patterns-Guide-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Guide-v1.0.pdf) | The guide, 157 pages | 4.9 MB | All rights reserved |
-| [AOD-Patterns-Deck-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Deck-v1.0.pdf) | All 44 pattern cards, fronts and backs, laid out for double-sided printing with cut marks | 17 MB | CC BY 4.0 |
-| [AOD-Patterns-Sheets-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Sheets-v1.0.pdf) | Each card on its own letter-size page | 26 MB | CC BY 4.0 |
+| File | What it is | License |
+|------|------------|---------|
+| [AOD-Patterns-Guide-v1.0.pdf](AOD-Patterns-Guide-v1.0.pdf) | The guide, 157 pages. [Download PDF (v1.0, 4.9 MB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Guide-v1.0.pdf) | All rights reserved |
+| AOD Patterns card deck | All 44 pattern cards, fronts and backs, laid out for double-sided printing with cut marks. [Download PDF (v1.0, 17 MB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Deck-v1.0.pdf) | CC BY 4.0 |
+| AOD Patterns card sheets | Each card on its own letter-size page. [Download PDF (v1.0, 26 MB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-patterns-v1.0/AOD-Patterns-Sheets-v1.0.pdf) | CC BY 4.0 |
+| [cards/](cards/) | Every card, front and back, as a PNG. Browse them below in [The pattern cards](#the-pattern-cards) | CC BY 4.0 |
 
 ## What's inside
 

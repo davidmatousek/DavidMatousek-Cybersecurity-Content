@@ -26,7 +26,7 @@ export SEATBELT_PROFILE=strict-proxied
 export GEMINI_SANDBOX_PROXY_COMMAND="node $HOME/.gemini/allowlist-proxy.mjs"
 ```
 
-Save `allowlist-proxy.mjs` as `~/.gemini/allowlist-proxy.mjs`, and edit its host list for your package registries and Git host. Keep `googleapis.com`: Gemini CLI's own calls to the Gemini API go through the proxy.
+Save `allowlist-proxy.mjs` as `~/.gemini/allowlist-proxy.mjs`, and edit its host list for your package registries and Git host. Keep `googleapis.com`. Gemini CLI's own calls to the Gemini API go through the proxy.
 
 On macOS the proxied profiles also need a `timeout` command on your PATH, which macOS doesn't include. Without it Gemini CLI waits for the proxy forever and never starts. Install GNU coreutils (Homebrew: `brew install coreutils`) and add its `gnubin` folder to your PATH.
 
@@ -39,7 +39,7 @@ On macOS the proxied profiles also need a `timeout` command on your PATH, which 
 | `GEMINI_SANDBOX_PROXY_COMMAND` (environment) | the proxy | Starts the allowlist proxy with each session. |
 | `security.disableYoloMode` | `true` | A `--yolo` flag or YOLO approval mode stops Gemini CLI with an error. |
 | `security.disableAlwaysAllow` | `true` | Removes the "Always allow" choice from approval prompts, so each action is approved on its own. |
-| `security.enablePermanentToolApproval` | `false` | Approvals never carry over to the next session. This is the default; the file states it. |
+| `security.enablePermanentToolApproval` | `false` | Approvals never carry over to the next session. This is the default. The file states it. |
 | `security.environmentVariableRedaction.enabled` | `true` | Hides environment variables with secret-looking names from shell commands and hooks. Off by default. |
 
 ## Policy rules
@@ -52,7 +52,7 @@ On macOS the proxied profiles also need a `timeout` command on your PATH, which 
 **How the rules behave**
 
 - A deny rule applies in every approval mode.
-- Each rule matches text in the tool's arguments. A command that builds a path in pieces gets past it, so use a `strict` sandbox profile as well: it blocks reads outside the project no matter how the path is written.
+- Each rule matches text in the tool's arguments. A command that builds a path in pieces gets past it, so use a `strict` sandbox profile as well. It blocks reads outside the project no matter how the path is written.
 - The configuration rule also blocks shell commands that only read those files, for example `cat .gemini/settings.json`.
 
 ## What these settings don't cover

@@ -1,6 +1,6 @@
 # Dev container for AI coding agents
 
-Isolation level 2 on the sandbox page: the agent runs in a container that sees only the project. v1.0 draft, December 2026. **Not tested yet:** it needs a Docker run. License: MIT.
+This is isolation level 2 on the sandbox page. The agent runs in a container that sees only the project. v1.0 draft, December 2026. **Not tested yet:** it needs a Docker run. License: MIT.
 
 | File | What it is |
 |------|------------|
@@ -14,7 +14,7 @@ Copy `devcontainer.json` to `.devcontainer/devcontainer.json` in your project, t
 
 | Setting | What it does |
 |---------|--------------|
-| `workspaceMount` and `workspaceFolder` | Replace the default mount with the project folder only. Set both: each requires the other. |
+| `workspaceMount` and `workspaceFolder` | Replace the default mount with the project folder only. Set both. Each requires the other. |
 | `mounts: []` | No extra folders from your machine, such as `~/.ssh` or `~/.aws`. |
 | `remoteEnv` `SSH_AUTH_SOCK: ""` | Meant to stop commands in the container from using your forwarded SSH agent. Untested. |
 

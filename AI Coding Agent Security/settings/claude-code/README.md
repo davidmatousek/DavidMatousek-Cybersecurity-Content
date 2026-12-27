@@ -2,7 +2,7 @@
 
 `settings.json` in this folder. v1.0, December 2026. Checked against the Claude Code docs and tested on Claude Code 2.1.357 (macOS), December 2026. License: MIT.
 
-Settings files are strict JSON, so the file can't hold comments. This README is its header.
+Settings files are strict JSON, so the file can't hold comments. This README explains each setting.
 
 ## Where to put it
 
@@ -24,7 +24,7 @@ After any change, run `/status` in Claude Code to confirm the file loaded. A set
 | `sandbox.enabled` | `true` | Runs the agent's shell commands (Bash) and their child processes in the operating system sandbox. Off by default. |
 | `sandbox.failIfUnavailable` | `true` | Claude Code exits at startup if the sandbox can't start. Without it, commands run unsandboxed. It checks only at startup. |
 | `sandbox.allowUnsandboxedCommands` | `false` | Claude Code ignores the agent's request to rerun a blocked command outside the sandbox. |
-| `sandbox.autoAllowBashIfSandboxed` | `false` | Sandboxed commands still follow permission rules and ask for approval. Set it to `true` for fewer prompts; the sandbox and deny rules still apply. |
+| `sandbox.autoAllowBashIfSandboxed` | `false` | Sandboxed commands still follow permission rules and ask for approval. Set it to `true` for fewer prompts. The sandbox and deny rules still apply. |
 | `sandbox.network.allowedDomains` | 4 hosts | The hosts sandboxed commands can reach. Add your package registries and Git host. |
 | `sandbox.network.strictAllowlist` | `true` | Blocks every host not on the list. Without it, Claude Code asks or decides by permission mode for unlisted hosts. Read only from user settings, managed settings, or `--settings`. |
 | `permissions.deny` | list below | Blocks reads of secrets and edits to configuration files, in every permission mode. |

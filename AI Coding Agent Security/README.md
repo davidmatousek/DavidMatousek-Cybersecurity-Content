@@ -1,45 +1,39 @@
 # AI Coding Agent Security
 
-Agent files and settings files for running AI coding agents with least privilege. They go with three one-page references:
+Agent files and settings files for running AI coding agents with least privilege, with the three one-page references and two guides that explain them. Version 1.0, December 2026.
 
-1. Securing AI Coding Agents in the IDE
-2. How to Set Up a Sandbox for AI Coding Agents
-3. How to Build a Secure AI Coding Agent
-
-Two guides give the full setup behind references 2 and 3, step by step: [How to Set Up a Sandbox for AI Coding Agents](guides/how-to-set-up-a-sandbox.md) and [How to Build a Secure AI Coding Agent](guides/how-to-build-a-secure-agent.md). Each is six pages.
-
-Version 1.0, December 2026.
-
-## Download
-
-The PDFs are free downloads from the [v1.0 release](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/tag/ai-coding-agent-security-v1.0). The one-page references are one US Letter page each. The guides are six pages each, with the same text as the Markdown in `guides/`.
-
-| File | What it covers | Size |
-|------|----------------|------|
-| [Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf) | Six threats to a developer workstation and five controls that reduce them | 406 KB |
-| [How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf) | Isolation levels, sandbox settings for four coding tools, and three tests | 333 KB |
-| [How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf) | Six steps from choosing a role to testing the agent | 370 KB |
-| [How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-Guide-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-Guide-v1.0.pdf) | Guide: isolation levels, setup for four coding tools, a dev container, and verification tests | 668 KB |
-| [How-to-Build-a-Secure-AI-Coding-Agent-Guide-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-Guide-v1.0.pdf) | Guide: roles, the annotated agent file, field reference, instructions, and verification tests | 531 KB |
-
-The three one-page references (select a page to download its PDF):
+## The one-page references
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf"><img src="previews/Securing-AI-Coding-Agents-in-the-IDE-v1.0.png" width="240" alt="Securing AI Coding Agents in the IDE, one-page reference"></a><br><b>Securing AI Coding Agents in the IDE</b></td><td align="center" valign="top" width="33%"><a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf"><img src="previews/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.png" width="240" alt="How to Set Up a Sandbox for AI Coding Agents, one-page reference"></a><br><b>How to Set Up a Sandbox for AI Coding Agents</b></td><td align="center" valign="top" width="33%"><a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf"><img src="previews/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.png" width="240" alt="How to Build a Secure AI Coding Agent, one-page reference"></a><br><b>How to Build a Secure AI Coding Agent</b></td>
+<td align="center" valign="top" width="33%"><a href="pages/Securing-AI-Coding-Agents-in-the-IDE-v1.0.png"><img src="pages/Securing-AI-Coding-Agents-in-the-IDE-v1.0.png" width="240" alt="Securing AI Coding Agents in the IDE, one-page reference"></a><br><b>Securing AI Coding Agents in the IDE</b><br><a href="pages/Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf">View the PDF</a> · <a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf">Download PDF (v1.0, 396 KB)</a></td>
+<td align="center" valign="top" width="33%"><a href="pages/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.png"><img src="pages/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.png" width="240" alt="How to Set Up a Sandbox for AI Coding Agents, one-page reference"></a><br><b>How to Set Up a Sandbox for AI Coding Agents</b><br><a href="pages/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf">View the PDF</a> · <a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf">Download PDF (v1.0, 325 KB)</a></td>
+<td align="center" valign="top" width="33%"><a href="pages/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.png"><img src="pages/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.png" width="240" alt="How to Build a Secure AI Coding Agent, one-page reference"></a><br><b>How to Build a Secure AI Coding Agent</b><br><a href="pages/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf">View the PDF</a> · <a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf">Download PDF (v1.0, 361 KB)</a></td>
 </tr>
 </table>
+
+Each is one US Letter page.
+
+## The guides
+
+The two guides give the full setup behind the second and third references, step by step. Each is six pages. The PDF has the same text as the Markdown.
+
+| Guide | What it covers | PDF |
+|-------|----------------|-----|
+| [How to Set Up a Sandbox for AI Coding Agents](guides/how-to-set-up-a-sandbox.md) | Isolation levels, setup for four coding tools, a dev container, and verification tests | [View the PDF](guides/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-Guide-v1.0.pdf) · [Download PDF (v1.0, 668 KB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-Guide-v1.0.pdf) |
+| [How to Build a Secure AI Coding Agent](guides/how-to-build-a-secure-agent.md) | Roles, the annotated agent file, field reference, instructions, and verification tests | [View the PDF](guides/How-to-Build-a-Secure-AI-Coding-Agent-Guide-v1.0.pdf) · [Download PDF (v1.0, 531 KB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-Guide-v1.0.pdf) |
 
 ## What's here
 
 | Folder | What it holds |
 |--------|---------------|
-| `guides/` | The two guides, in Markdown |
+| `pages/` | The three one-page references, each as a PNG and a PDF |
+| `guides/` | The two guides, in Markdown and PDF |
 | `agents/<coding-tool>/` | Six agent files per coding tool, one per role |
 | `settings/<coding-tool>/` | Settings files that turn on the sandbox, the network allowlist, and deny rules, with a README that explains each setting |
-| `settings/dev-container/` | A dev container template that mounts only the project (isolation level 2), with its tests. Not tested yet |
+| `settings/dev-container/` | A dev container template that mounts only the project (isolation level 2 on the sandbox page), with its tests. Not tested yet |
 
-Coding tools: `claude-code/` (Claude Code, command line and VS Code extension), `github-copilot/`, `antigravity/`, `codex/`. Gemini CLI files are an extra; see [Gemini CLI (enterprise Code Assist)](#gemini-cli-enterprise-code-assist).
+Coding tools: `claude-code/` (Claude Code, command line and VS Code extension), `github-copilot/`, `antigravity/`, `codex/`. Gemini CLI files are an extra. See [Gemini CLI (enterprise Code Assist)](#gemini-cli-enterprise-code-assist).
 
 ## The six roles
 
@@ -50,13 +44,13 @@ Pick the role with the least access that can do the task. If a task fits two rol
 | Reviewer | `reviewer` | Read, Grep, Glob | Read-only code access |
 | Security auditor | `security-auditor` | Read, Grep, Glob, Bash | Runs security scanners in the sandbox. Bash can still write files in the project. |
 | Test runner | `test-runner` | Read, Grep, Glob, Bash | Runs tests in the sandbox. Bash can still write files in the project. |
-| Documentation writer | `documentation-writer` | Read, Grep, Glob, Edit, Write | Edits files; no command execution |
+| Documentation writer | `documentation-writer` | Read, Grep, Glob, Edit, Write | Edits files. Can't run commands. |
 | Developer | `developer` | Read, Grep, Glob, Edit, Write, Bash | Code changes inside the sandbox |
-| Researcher | `researcher` | Read, WebFetch, WebSearch | Web research; no file writes or command execution |
+| Researcher | `researcher` | Read, WebFetch, WebSearch | Web research. Can't write files or run commands. |
 
 ## How to use them
 
-1. Set up the session settings first: copy the settings for your coding tool into your user settings, or ask your administrator to put them in managed settings. Don't put them in the project's own settings, which anyone who can change the repository can change.
+1. Set up the session settings first. Copy the settings for your coding tool into your user settings, or ask your administrator to put them in managed settings. Don't put them in the project's own settings, which anyone who can change the repository can change.
 2. Copy the role file into your project's agent folder:
 
    | Coding tool | File | Save it in |
@@ -77,7 +71,7 @@ Every line has a comment:
 - **[ENFORCED]** The coding tool applies this field. The model can't change it.
 - **[GUIDANCE]** The model reads this. It lowers risk but is not a control.
 
-The instructions guide the model. The fields and the session settings enforce. Each instruction section names the setting that enforces the same rule, or says it isn't enforced.
+The coding tool enforces the fields and session settings. The instructions only guide the model. Each instruction section names the setting that enforces the same rule, or says it isn't enforced.
 
 ## Tests
 

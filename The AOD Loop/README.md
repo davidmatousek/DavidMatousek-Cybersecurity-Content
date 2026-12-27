@@ -1,14 +1,12 @@
 # The AOD Loop
 
-A one-page poster of how [AOD-Kit](https://github.com/davidmatousek/agentic-oriented-development-kit), an open-source template for building software with AI coding agents in Claude Code, runs a project: set it up once (Kickstart), plan each batch of features (Blueprint), then take each feature through six stages with a review at each one (the Loop). Each step shows its command and what it does.
+A one-page poster of how [AOD-Kit](https://github.com/davidmatousek/agentic-oriented-development-kit) runs a project. AOD-Kit is an open-source template for building software with AI coding agents in Claude Code. AOD stands for Agentic-Oriented Development. You set the kit up once (Kickstart), plan each batch of features (Blueprint), and take each feature through six reviewed stages (the Loop). Each step shows its command and what it does.
 
-<a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-loop-v1.0/The-AOD-Loop-v1.0.pdf"><img src="The-AOD-Loop-v1.0.png" width="640" alt="The AOD Loop v1.0, the one-page poster"></a>
+<a href="The-AOD-Loop-v1.0.png"><img src="The-AOD-Loop-v1.0.png" width="640" alt="The AOD Loop v1.0, the one-page poster"></a>
 
-## Download
+[View the PDF](The-AOD-Loop-v1.0.pdf) · [Download PDF (v1.0, 997 KB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-loop-v1.0/The-AOD-Loop-v1.0.pdf)
 
-| File | What it covers | Size |
-|------|----------------|------|
-| [The-AOD-Loop-v1.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/aod-loop-v1.0/The-AOD-Loop-v1.0.pdf) | v1.0, one US Letter page, from the [v1.0 release](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/tag/aod-loop-v1.0). Matches AOD-Kit v2.3.0 | 1.0 MB |
+One US Letter page. Version 1.0, December 2026. Matches AOD-Kit v2.3.0.
 
 To use the kit itself, start at [github.com/davidmatousek/agentic-oriented-development-kit](https://github.com/davidmatousek/agentic-oriented-development-kit).
 
