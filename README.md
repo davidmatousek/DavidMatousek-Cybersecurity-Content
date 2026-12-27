@@ -13,6 +13,7 @@ Each reference is one US Letter page.
 | Securing AI Coding Agents in the IDE | Six threats to a developer workstation and five controls that reduce them | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/Securing-AI-Coding-Agents-in-the-IDE-v1.0.pdf) | CC BY 4.0 |
 | How to Set Up a Sandbox for AI Coding Agents | Isolation levels, sandbox settings for four coding tools, and three tests | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Set-Up-a-Sandbox-for-AI-Coding-Agents-v1.0.pdf) | CC BY 4.0 |
 | How to Build a Secure AI Coding Agent | Six steps from choosing a role to testing the agent | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/ai-coding-agent-security-v1.0/How-to-Build-a-Secure-AI-Coding-Agent-v1.0.pdf) | CC BY 4.0 |
+| AI Agent Sandbox Isolation Types | Five sandbox types for AI agents, ordered by isolation strength, with what each shares with the host and how an escape happens | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/sandbox-isolation-types-v1.0/AI-Agent-Sandbox-Isolation-Types-v1.0.pdf) | CC BY 4.0 |
 
 The agent files and settings files that go with these pages, for Claude Code, GitHub Copilot, Antigravity, and Codex, are in [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md) (MIT).
 
@@ -82,7 +83,7 @@ Views are my own, not my employer's.
 
 ## License
 
-Each folder carries its own terms. In [AOD Patterns](./AOD%20Patterns/README.md#license), the pattern cards are CC BY 4.0 and the guide is all rights reserved. In [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md#license), the one-page PDFs and the guides are CC BY 4.0 and the agent and settings files are MIT. The rest of this content is shared for educational and professional use. See each framework document for its terms.
+Each folder carries its own terms. In [AOD Patterns](./AOD%20Patterns/README.md#license), the pattern cards are CC BY 4.0 and the guide is all rights reserved. In [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md#license), the one-page PDFs and the guides are CC BY 4.0 and the agent and settings files are MIT. In [AI Agent Sandbox Isolation Types](./AI%20Agent%20Sandbox%20Isolation%20Types/README.md#license), the PDF is CC BY 4.0. The rest of this content is shared for educational and professional use. See each framework document for its terms.
 
 ## Contributing
 
