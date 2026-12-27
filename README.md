@@ -35,7 +35,7 @@ More on each: [AOD Patterns](./AOD%20Patterns/README.md) (what's inside, the eig
 
 | Title | What it covers | Version | Download | License |
 |-------|----------------|---------|----------|---------|
-| The Seven Strategic Cybersecurity Posture Domains | A strategic framework for assessing and improving an organization's security posture across seven domains | v1.0 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/raw/main/The%20Seven%20Strategic%20Cybersecurity%20Posture%20Domains/The%20Seven%20Strategic%20Cybersecurity%20Posture%20Domains%20v1.0.pdf) | [See License](#license) |
+| The Seven Strategic Cybersecurity Posture Domains | 81 security tool categories in seven posture management domains: cloud, application, data, AI, network, identity, and endpoint, with the categories each domain shares | v1.1 | [PDF](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/seven-posture-domains-v1.1/The-Seven-Strategic-Cybersecurity-Posture-Domains-v1.1.pdf), [v1.0 (2025)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/raw/main/The%20Seven%20Strategic%20Cybersecurity%20Posture%20Domains/The%20Seven%20Strategic%20Cybersecurity%20Posture%20Domains%20v1.0.pdf) | CC BY 4.0 |
 | Security Manifesto | A 10-principle security framework for AI-assisted development. It plugs into Claude Code or any AI coding assistant to enforce secure-by-default practices | 2025 | [Framework](./SecurityManifesto/SecurityManifesto.md), [Integration guide](./SecurityManifesto/Readme.md) | [See License](#license) |
 
 The Security Manifesto covers memory safety, input validation, secure defaults, security logging, least privilege, encryption, fail-secure patterns, dependency security, secret management, and security testing integration.
@@ -83,7 +83,7 @@ Views are my own, not my employer's.
 
 ## License
 
-Each folder carries its own terms. In [AOD Patterns](./AOD%20Patterns/README.md#license), the pattern cards are CC BY 4.0 and the guide is all rights reserved. In [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md#license), the one-page PDFs and the guides are CC BY 4.0 and the agent and settings files are MIT. In [AI Agent Sandbox Isolation Types](./AI%20Agent%20Sandbox%20Isolation%20Types/README.md#license), the PDF is CC BY 4.0. The rest of this content is shared for educational and professional use. See each framework document for its terms.
+Each folder carries its own terms. In [AOD Patterns](./AOD%20Patterns/README.md#license), the pattern cards are CC BY 4.0 and the guide is all rights reserved. In [AI Coding Agent Security](./AI%20Coding%20Agent%20Security/README.md#license), the one-page PDFs and the guides are CC BY 4.0 and the agent and settings files are MIT. In [AI Agent Sandbox Isolation Types](./AI%20Agent%20Sandbox%20Isolation%20Types/README.md#license), the PDF is CC BY 4.0. In [The Seven Strategic Cybersecurity Posture Domains](./The%20Seven%20Strategic%20Cybersecurity%20Posture%20Domains/README.md#license), the v1.1 PDF is CC BY 4.0. The rest of this content is shared for educational and professional use. See each framework document for its terms.
 
 ## Contributing
 
