@@ -1,91 +1,59 @@
-# Claude Code Security Development Assistant Integration
+# Security Manifesto
 
-This directory contains the SecurityManifesto.md file that transforms Claude Code into a security-first development assistant. Follow these instructions to integrate it into your Claude Code project.
+Ten secure-coding rules for AI coding agents, and the check that enforces each one. You add the rules to your project's instruction file, and the coding agent reads them at the start of each session. Each rule names the continuous integration (CI) or review check that enforces it. Your team sets up those checks. This folder doesn't include them. The rules cover the code the agent writes. For the agent's own permissions and sandbox, see [AI Coding Agent Security](../AI%20Coding%20Agent%20Security/README.md).
 
-## Quick Setup
+Version 2.0, December 2026, by David Matousek.
 
-### Step 1: Copy the SecurityManifesto.md file
-Copy the `SecurityManifesto.md` file to your project's root directory or a dedicated directory like `docs/` or `.claude/`.
+<a href="https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/security-manifesto-v2.0/Security-Manifesto-v2.0.pdf"><img src="Security-Manifesto-v2.0.png" width="640" alt="Security Manifesto v2.0, the one-page reference"></a>
 
-### Step 2: Update your CLAUDE.md file
-Add a reference to the SecurityManifesto.md in your `CLAUDE.md` file:
+## Files
 
-```markdown
-## Security Guidelines
+| File | What it is |
+|------|------------|
+| [SecurityManifesto.md](SecurityManifesto.md) | The ten rules and the Definition of done (the checks a change must pass before it counts as finished), written for a coding agent to read. Its contents go into your AGENTS.md file, as the setup below shows. |
+| [Security-Manifesto-v2.0.pdf](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/security-manifesto-v2.0/Security-Manifesto-v2.0.pdf) | The same rules on one US Letter page, with setup notes and a glossary, from the [v2.0 release](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/tag/security-manifesto-v2.0). |
+| [v1.0/](v1.0/) | The 2025 version, kept for reference. |
 
-Claude Code must follow the security principles outlined in `SecurityManifesto.md` for all code generation, file operations, and development assistance. This includes mandatory security checks, secure coding practices, and security-first development approach as defined in the manifesto.
-```
+## Set it up
 
-Ensure the SecurityManifesto.md file is in the same directory as your CLAUDE.md or provide the correct path.
+1. **Add the rules to AGENTS.md.** Add the contents of [SecurityManifesto.md](SecurityManifesto.md) to the end of your project's AGENTS.md file, the shared instruction file that many coding agents read. If your project has no AGENTS.md, create one at the repository root. The [agents.md](https://agents.md/) site lists the coding agents that read it. If yours isn't listed, add the contents to the instruction file your agent does read.
+2. **Claude Code: load AGENTS.md from CLAUDE.md.** Skip this step if you don't use Claude Code. CLAUDE.md is Claude Code's own instruction file. Claude Code reads AGENTS.md only when the project has no CLAUDE.md. If your project has no CLAUDE.md, step 1 is enough. If it has one, or you add one later, add this line anywhere in it:
 
-## What This Does
+   ```markdown
+   @AGENTS.md
+   ```
 
-Once integrated, Claude Code will:
+   The `@` line is Claude Code's import syntax, and it loads the file into every session. A sentence that only names the file, such as "Follow the rules in AGENTS.md," doesn't.
+3. **Set up the checks.** Instruction files (AGENTS.md, CLAUDE.md) are not enforced. The agent can skip a rule, so each rule names the check that enforces it. Add these checks to your CI pipeline and review process:
 
-- Enforce secure coding practices by default
-- Validate all external inputs in generated code
-- Never include hardcoded secrets or credentials
-- Use memory-safe languages and practices
-- Implement proper authentication and authorization
-- Include security logging and error handling
-- Apply encryption and secure communication protocols
-- Follow the principle of least privilege
-- Suggest security testing and dependency scanning
+   | Rule | Check |
+   |-------|-------|
+   | 1. Use memory-safe languages | Design review of the language chosen for new code, and, if you use Rust, a linter rule that flags `unsafe` blocks (code that turns off Rust's memory-safety checks) |
+   | 2. Validate all input | Static application security testing (SAST) as a required CI check |
+   | 3. Secure by default | Access-control tests that confirm unauthorized requests are denied |
+   | 4. Log and alert | Tests that confirm security events are logged, and alert rules in your monitoring tool |
+   | 5. Least privilege | Infrastructure-as-code scanning in CI, and review of every permission change |
+   | 6. Encrypt data | SAST rules for weak cryptography and TLS settings |
+   | 7. Fail securely | Tests for error and timeout paths |
+   | 8. Check every dependency | Reviewer sign-off on each new package, software composition analysis (SCA) and a lockfile check in CI, and a software bill of materials (SBOM) for each release |
+   | 9. Keep secrets out of code | Secret scanning in a pre-commit hook and in CI |
+   | 10. Security tests and human review | Branch protection that requires SAST, SCA, and secret scanning to pass, plus a human approval, before merge |
 
-## CLAUDE.md Configuration Examples
+4. **Check that the rules loaded.** Start a new session and ask the coding agent to list the security rules it was given. If it can't name the ten rules, the file isn't loaded. This test shows the rules are loaded, not that they're followed. The checks in step 3 do that.
 
-### For Web Applications:
-```markdown
-# Project Security Requirements
-Follow the SecurityManifesto.md guidelines with special attention to:
-- XSS and CSRF protection
-- Content Security Policy implementation
-- Secure session management
-```
 
-### For API Projects:
-```markdown
-# API Security Focus
-Apply SecurityManifesto.md principles with emphasis on:
-- Authentication (JWT, OAuth2)
-- Rate limiting implementation
-- Input validation and sanitization
-- API versioning security
-```
+## What changed from v1.0
 
-### For Database-Heavy Projects:
-```markdown
-# Database Security Priority
-Use SecurityManifesto.md with focus on:
-- Parameterized queries only
-- Connection security and encryption
-- Proper access control implementation
-```
+- Each rule names the check that enforces it, because instruction files are not enforced.
+- The setup loads the file into every session. The v1.0 setup named the file in a sentence in CLAUDE.md, which doesn't load it.
+- It works with any coding agent that reads AGENTS.md, not only Claude Code.
+- New in the rules: confirm a package exists before adding it (AI models invent package names), pin versions in a lockfile, build an SBOM, treat AI model output as untrusted input, support phishing-resistant MFA, hash passwords with a slow, salted function, make algorithms configurable so you can move to post-quantum key exchange, and leave merge to a person.
+- New section: a Definition of done, with each item labeled Code (a test or scanner) or Human (a reviewer).
+- Removed: the canned replies and refusal message that v1.0 scripted for the agent. They shaped its tone but not the code's security. Also removed: the lists by technology (web, API, database, cloud). Scanner jobs that v1.0 asked the agent to do, such as scanning for secrets, are now checks in CI.
+- Shorter: SecurityManifesto.md is 116 lines, down from 189. [Anthropic advises](https://code.claude.com/docs/en/memory) keeping CLAUDE.md under 200 lines, because longer files use more of the agent's context window (the text it can hold at once) and are followed less reliably. Imported files count toward that size, so keep the rest of CLAUDE.md short.
 
-## Verification
+## License
 
-After setup, test that the security guidelines are working by asking Claude Code to generate a simple login function or API endpoint. You should see security features included by default.
+SecurityManifesto.md, the PDF, and the PNG preview are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When you copy the rules, keep the last two lines of SecurityManifesto.md, which give the credit the license asks for. The [v1.0/](v1.0/) files keep the terms they were published with, shared for educational and professional use. See [LICENSE.md](LICENSE.md).
 
-## Security Benefits
-
-This integration ensures your Claude Code assistant will:
-
- Generate secure code by default  
- Never create vulnerabilities like SQL injection or XSS  
- Include proper input validation  
- Implement authentication and authorization  
- Use secure communication protocols  
- Follow security best practices for your tech stack  
- Suggest security testing approaches  
-
-## Troubleshooting
-
-**Issue**: Claude Code isn't following security guidelines  
-**Solution**: Ensure SecurityManifesto.md content is at the beginning of your CLAUDE.md file for maximum visibility.
-
-**Issue**: Getting overly restrictive security responses  
-**Solution**: You can request specific functionality with "while maintaining security best practices" to balance security with functionality.
-
-## Support
-
-For questions about implementing these security guidelines in your specific tech stack, mention your technology stack when asking Claude Code for help.
+By David Matousek. Views are my own, not my employer's.
