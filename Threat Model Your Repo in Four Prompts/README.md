@@ -2,11 +2,11 @@
 
 A one-page reference with four prompts that build a first threat model of a code repository, for developers and security teams. It includes an example threat model of OWASP Juice Shop, a practice app that is insecure on purpose.
 
-<a href="Threat-Model-Your-Repo-in-Four-Prompts-v1.0.png"><img src="Threat-Model-Your-Repo-in-Four-Prompts-v1.0.png" width="640" alt="Threat Model Your Repo in Four Prompts v1.0, the one-page reference"></a>
+<a href="Threat-Model-Your-Repo-in-Four-Prompts-v1.1.png"><img src="Threat-Model-Your-Repo-in-Four-Prompts-v1.1.png" width="640" alt="Threat Model Your Repo in Four Prompts v1.1, the one-page reference"></a>
 
-[View the PDF](Threat-Model-Your-Repo-in-Four-Prompts-v1.0.pdf) · [Download PDF (v1.0, 349 KB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/threat-model-four-prompts-v1.0/Threat-Model-Your-Repo-in-Four-Prompts-v1.0.pdf)
+[View the PDF](Threat-Model-Your-Repo-in-Four-Prompts-v1.1.pdf) · [Download PDF (v1.1, 399 KB)](https://github.com/davidmatousek/DavidMatousek-Cybersecurity-Content/releases/download/threat-model-four-prompts-v1.1/Threat-Model-Your-Repo-in-Four-Prompts-v1.1.pdf)
 
-One US Letter page. Version 1.0, December 2026.
+One US Letter page. Version 1.1, December 2026. Prompt 4 now asks for a C4 container diagram, a standard drawing of running apps and data stores.
 
 ## The prompts
 
@@ -49,10 +49,15 @@ Result: five ranked threats, with fixes and tests.
 ### 4. Draw it
 
 ```text
-Draw the threat model as a one-page diagram and save it as threat-model.html. Show the
-architecture top to bottom, with trust boundaries as dashed lines. Put each of the top five
-threats in red on the component it affects, with its fix beside it. White background, large
-text, nothing overlapping.
+Draw the threat model as a C4 container diagram and save it as threat-model.html. One
+portrait page, top to bottom, nine boxes or fewer: users, running apps, data stores, and
+outside services. Give each box a name, its technology, and a short description. Label each
+arrow with what it does. Put each of the top five threats on the box or arrow it affects, as
+a small card: its rank in a red circle, a red title and one line on how it works on pale
+red, then the fix in green text on white. Keep the style light: system sans-serif font, navy
+title and arrows, rounded corners, thin borders, pale gray boxes, white boxes for outside
+services, cylinders for data stores, and dashed rounded outlines for trust boundaries. No
+solid red or green blocks. Add a small key at the bottom. Large text, nothing overlapping.
 ```
 
 Result: a one-page threat model to share.
